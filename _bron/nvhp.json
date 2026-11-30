@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T14:25:51.729Z",
+ "bijgewerkt": "2026-11-30T14:33:08.486Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -223,7 +223,7 @@
    "tijd": "13:15–17:00",
    "loc": "Zwolle",
    "doc": "Frank Paalman",
-   "plaatsen": null
+   "plaatsen": 16
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -247,7 +247,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Eric Bastiaan Pothoven",
-   "plaatsen": 1
+   "plaatsen": 0
   },
   {
    "t": "Senioren en Overwaarde",
@@ -295,7 +295,7 @@
    "tijd": "13:15–17:00",
    "loc": "Heerenveen",
    "doc": "Jasper Korrel",
-   "plaatsen": 11
+   "plaatsen": 10
   },
   {
    "t": "Zelfstandig wonen en financieren (voorheen De Alleenstaande Klant)",
@@ -423,7 +423,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 0
+   "plaatsen": 1
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -487,7 +487,7 @@
    "tijd": "09:15–13:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 19
+   "plaatsen": 18
   },
   {
    "t": "Senioren en Overwaarde",
@@ -551,7 +551,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Harry van Houdt",
-   "plaatsen": 12
+   "plaatsen": 13
   },
   {
    "t": "Hypotheken en Vermogen: alles over Box 3",
