@@ -1,6 +1,60 @@
 {
- "bijgewerkt": "2026-11-30T17:04:43.267Z",
+ "bijgewerkt": "2026-12-02T00:01:36.949Z",
  "items": [
+  {
+   "d": "2026-12-01",
+   "t": "Vraag uit de praktijk: zijn opruimingskosten voldoende bij verspreide zonnepaneeldeeltjes?",
+   "u": "https://www.adfiz.nl/nieuws/vraag-uit-de-praktijk-zijn-opruimingskosten-voldoende-bij-verspreide-zonnepaneeldeeltjes/",
+   "x": "Hoe moet je kijken naar de kosten na een brand waarbij deeltjes van zonnepanelen in de omgeving terechtkomen? Zijn dat opruimingskosten of kan ook sprake zijn van saneringskosten? En biedt de reguliere brandverzekering daarvoor dekking?",
+   "bron": "Adfiz",
+   "home": "https://www.adfiz.nl/",
+   "opgehaald": "2026-12-01"
+  },
+  {
+   "t": "Nieuwe Q&A over samenlopende invaar- en CWO-meldingen",
+   "u": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/transitienieuws-nieuwe-qa-over-samenlopende-invaar-en-cwo-meldingen/",
+   "d": "2026-12-01",
+   "x": "DNB heeft een nieuwe Q&A gepubliceerd over de onderbouwing en beoordeling van een invaarmelding en een voorgenomen collectieve waardeoverdracht op grond van artikel 84 Pensioenwet (CWO84) die op of kort na de invaardatum plaatsvindt.",
+   "bron": "DNB",
+   "home": "https://www.dnb.nl/",
+   "opgehaald": "2026-12-01"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Keynote speech by Petra Hielkema at Bafin's Jahreskonferenz der Versicherungsaufsicht 2026",
+   "u": "https://www.eiopa.europa.eu/keynote-speech-petra-hielkema-bafins-jahreskonferenz-der-versicherungsaufsicht-2026-2026-12-01_en",
+   "x": "Speech delivered by Petra Hielkema, EIOPA Chairperson in Bonn, Germany, 1 December 2026",
+   "bron": "EIOPA",
+   "home": "https://www.eiopa.europa.eu/",
+   "opgehaald": "2026-12-02"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "EIOPA assesses how climate adaptation measures can be reflected in prudential requirements",
+   "u": "https://www.eiopa.europa.eu/eiopa-assesses-how-climate-adaptation-measures-can-be-reflected-prudential-requirements-2026-12-01_en",
+   "x": "EIOPA published today a report assessing how the risk-reducing effects of climate adaptation measures can be better reflected in the prudential framework for (re)insurance undertakings in Europe.",
+   "bron": "EIOPA",
+   "home": "https://www.eiopa.europa.eu/",
+   "opgehaald": "2026-12-02"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Update NVGA Protocol Inkomen naar aanleiding van de pilots",
+   "u": "https://www.sivi.org/actueel/update-nvga-protocol-inkomen-naar-aanleiding-van-de-pilots/",
+   "x": "Het NVGA Protocol Inkomen is bijgewerkt op basis van ervaringen uit de pilotperiode. Lees welke wijzigingen zijn doorgevoerd en waar de actuele berichtspecificaties en AFD-definities beschikbaar zijn.",
+   "bron": "SIVI",
+   "home": "https://www.sivi.org/",
+   "opgehaald": "2026-12-01"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Langer Duurzaam Thuis gaat van start in Zeeland",
+   "u": "https://www.svn.nl/over-svn/nieuws/langer-duurzaam-thuis-gaat-van-start-in-zeeland/",
+   "x": "De Stimuleringsregeling Langer Duurzaam Thuis start in Zeeland. In Hulst kunnen woningeigenaren als eerste een lening aanvragen.",
+   "bron": "SVn",
+   "home": "https://www.svn.nl/",
+   "opgehaald": "2026-12-02"
+  },
   {
    "d": "2026-11-30",
    "t": "Maandcolumn: Niet erbij, wel erachter",
@@ -126,6 +180,24 @@
    "bron": "Verbond van Verzekeraars",
    "home": "https://www.verzekeraars.nl/",
    "opgehaald": "2026-11-30"
+  },
+  {
+   "t": "Cao-partijen houden huidige IDC-premiestaffel in stand",
+   "u": "https://www.verzekeraars.nl/publicaties/actueel/cao-partijen-houden-huidige-idc-premiestaffel-in-stand",
+   "d": "2026-11-30",
+   "x": "",
+   "bron": "Verbond van Verzekeraars",
+   "home": "https://www.verzekeraars.nl/",
+   "opgehaald": "2026-12-01"
+  },
+  {
+   "t": "DNB publiceert toezichtkalender verzekeraars 2027",
+   "u": "https://www.verzekeraars.nl/publicaties/actueel/dnb-publiceert-toezichtkalender-verzekeraars-2027",
+   "d": "2026-11-30",
+   "x": "",
+   "bron": "Verbond van Verzekeraars",
+   "home": "https://www.verzekeraars.nl/",
+   "opgehaald": "2026-12-01"
   },
   {
    "t": "DFO Signalen week 48 – 2026",
@@ -2853,15 +2925,6 @@
    "bron": "Verbond van Verzekeraars",
    "home": "https://www.verzekeraars.nl/",
    "opgehaald": "2026-11-19"
-  },
-  {
-   "t": "SIVI AFS-release juni 2026",
-   "u": "https://www.sivi.org/actueel/sivi-afs-release-juni-2026/",
-   "d": "2026-06-04",
-   "x": "Samenvatting van de maandelijkse release notes voor AFD 1.0, AFD 2.0 en het SIVI API-raamwerk.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
   }
  ]
 }
