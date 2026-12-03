@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T00:03:14.098Z",
+ "bijgewerkt": "2026-12-03T05:13:43.001Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -178,14 +178,6 @@
  ],
  "data": [
   {
-   "t": "Draagplichtovereenkomst",
-   "d": "2026-12-02",
-   "tijd": "09:15–13:00",
-   "loc": "Hoevelaken",
-   "doc": "Eric Bastiaan Pothoven",
-   "plaatsen": 0
-  },
-  {
    "t": "Senioren en Overwaarde",
    "d": "2026-12-03",
    "tijd": "09:15–13:00",
@@ -311,7 +303,7 @@
    "tijd": "13:15–17:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Frank Paalman",
-   "plaatsen": 16
+   "plaatsen": 15
   },
   {
    "t": "Financiering buiten gedragscode",
@@ -463,7 +455,7 @@
    "tijd": "09:15–13:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 18
+   "plaatsen": 17
   },
   {
    "t": "Senioren en Overwaarde",
@@ -479,7 +471,7 @@
    "tijd": "13:15–17:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 7
+   "plaatsen": 6
   },
   {
    "t": "De Nieuwe pensioenwet",
