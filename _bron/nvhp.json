@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T05:13:43.001Z",
+ "bijgewerkt": "2026-12-04T06:05:50.637Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -178,22 +178,6 @@
  ],
  "data": [
   {
-   "t": "Senioren en Overwaarde",
-   "d": "2026-12-03",
-   "tijd": "09:15–13:00",
-   "loc": "Zwolle",
-   "doc": "Frank Paalman",
-   "plaatsen": 7
-  },
-  {
-   "t": "De Nieuwe pensioenwet",
-   "d": "2026-12-03",
-   "tijd": "13:15–17:00",
-   "loc": "Zwolle",
-   "doc": "Frank Paalman",
-   "plaatsen": 16
-  },
-  {
    "t": "De Nieuwe pensioenwet",
    "d": "2026-12-07",
    "tijd": "09:15–13:00",
@@ -207,7 +191,7 @@
    "tijd": "13:15–17:00",
    "loc": "Oostzaan",
    "doc": "Frank Paalman",
-   "plaatsen": 5
+   "plaatsen": 4
   },
   {
    "t": "Draagplichtovereenkomst",
@@ -391,7 +375,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 2
+   "plaatsen": 3
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -455,7 +439,7 @@
    "tijd": "09:15–13:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 17
+   "plaatsen": 16
   },
   {
    "t": "Senioren en Overwaarde",
@@ -495,7 +479,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Rob Timmermans",
-   "plaatsen": 0
+   "plaatsen": 21
   },
   {
    "t": "Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies)",
@@ -527,7 +511,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 20
+   "plaatsen": 19
   }
  ]
 }
