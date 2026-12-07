@@ -1,4 +1,4 @@
-# Wekelijkse sitecheck – 2026-11-30
+# Wekelijkse sitecheck – 2026-12-07
 
 **Status:** ⚠️ aandachtspunten
 
@@ -16,14 +16,14 @@
 
 ## Overzicht
 - 561 pagina's in sitemap.xml; 561 indexeerbare pagina's
-- DFO Signalen: 90 pagina's, bijgewerkt 2026-11-30 (vorige week 90)
-- Serviceproviders (sp.dfobv.nl): 95 pagina's, bijgewerkt 2026-11-23 (vorige week 95)
-- Wft Permanent Actueel: 44 pagina's, bijgewerkt 2026-11-30 (vorige week 43)
-- AI Permanent Actueel: 12 pagina's, bijgewerkt 2026-11-30 (vorige week 12)
-- Nazorg & Onderhoud Portal: 2 pagina's, bijgewerkt 2026-11-30 (vorige week 2)
-- Vergaderruimte Amersfoort: 1 pagina's, bijgewerkt 2026-11-30 (vorige week 1)
+- DFO Signalen: 91 pagina's, bijgewerkt 2026-12-07 (vorige week 90)
+- Serviceproviders (sp.dfobv.nl): 95 pagina's, bijgewerkt 2026-12-07 (vorige week 95)
+- Wft Permanent Actueel: 44 pagina's, bijgewerkt 2026-12-07 (vorige week 44)
+- AI Permanent Actueel: 12 pagina's, bijgewerkt 2026-12-07 (vorige week 12)
+- Nazorg & Onderhoud Portal: 2 pagina's, bijgewerkt 2026-12-07 (vorige week 2)
+- Vergaderruimte Amersfoort: 2 pagina's, bijgewerkt 2026-12-07 (vorige week 1)
 - Opleidingsportaal: 75 items
 - NVHP-planning: 29 items
-- Nieuws: 306 items
-- zoeker: 5422 doorzoekbare items, waarvan 244 uit de portalen
+- Nieuws: 345 items
+- zoeker: 5424 doorzoekbare items, waarvan 246 uit de portalen
 - 356 webshoplinks gecontroleerd, 0 niet meer bereikbaar

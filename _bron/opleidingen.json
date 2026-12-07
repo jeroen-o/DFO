@@ -731,51 +731,27 @@
    "summary": "Volg de Workshop Zichtbaarheid en Marketing voor Hypotheekkantoren en ontdek hoe je jouw kantoor beter zichtbaar maakt. Leer meer klanten bereiken met praktische marketing, branding, online zichtbaarheid en slimme inzet van AI."
   },
   {
-   "href": "/cursus/zakelijk-financieren-voor-het-financieel-advieskantoor",
+   "href": "/cursus/zakelijk-financieren-analyse-en-structurering",
    "cols": [
-    "Zakelijk financieren voor het financieel advieskantoor",
-    "Meerdaagse training",
-    "Bedrijfsvoering",
-    "€ 1075,00"
-   ],
-   "summary": "Volg de opleiding Zakelijk Financieren voor het Financieel Advieskantoor en leer ondernemers begeleiden bij financieringsaanvragen. Krijg inzicht in jaarrekeningen, leencapaciteit, financieringsvormen en kredietbeoordeling."
-  },
-  {
-   "href": "/cursus/zakelijk-financieren-kansen-voor-de-financieel-adviseur",
-   "cols": [
-    "Zakelijk Financieren: kansen voor de financieel adviseur",
-    "Meerdaagse training",
-    "Bedrijfsvoering",
-    "€ 800,00"
-   ],
-   "summary": ""
-  }
- ],
- "evenementen": [
-  {
-   "href": null,
-   "cols": [
-    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
-    "02-12-2026",
-    "Hoevelaken",
-    "Eric Pothoven",
-    "2",
+    "Zakelijk Financieren Analyse en Structurering",
+    "Eendaagse training",
+    "Hypotheken",
     "€ 350,00"
    ],
    "summary": ""
   },
   {
-   "href": null,
+   "href": "/cursus/zakelijk-financieren-inzicht-en-toepassing",
    "cols": [
-    "Workshop Verkeersrecht (basis)",
-    "03-12-2026",
-    "Hoevelaken",
-    "Anita Hol-Bubeck",
-    "0",
-    "€ 310,00"
+    "Zakelijk Financieren Inzicht en Toepassing",
+    "Eendaagse training",
+    "Hypotheken",
+    "€ 350,00"
    ],
    "summary": ""
-  },
+  }
+ ],
+ "evenementen": [
   {
    "href": null,
    "cols": [
@@ -807,7 +783,7 @@
     "14-12-2026",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "5",
+    "4",
     "€ 235,00"
    ],
    "summary": ""
@@ -819,8 +795,20 @@
     "15-12-2026",
     "Hoevelaken",
     "Jan Buis",
-    "6",
+    "5",
     "€ 235,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Webinar actualiteiten",
+    "17-12-2026",
+    "Online",
+    "Jurjen Oosterbaan Martinius",
+    "8",
+    "€ 105,00"
    ],
    "summary": ""
   },
@@ -839,23 +827,11 @@
   {
    "href": null,
    "cols": [
-    "Webinar actualiteiten",
-    "17-12-2026",
-    "Online",
-    "Jurjen Oosterbaan Martinius",
-    "13",
-    "€ 105,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Leergang Hypothecair Planner",
     "13-01-2027",
     "Hoevelaken",
     "Monique Londema",
-    "7",
+    "6",
     "€ 2.400,00"
    ],
    "summary": ""
@@ -863,12 +839,12 @@
   {
    "href": null,
    "cols": [
-    "Workshop Risicogericht adviseren van MKB bedrijven",
-    "22-01-2027",
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "21-01-2027",
     "Hoevelaken",
-    "Joost Schipaanboord",
-    "10",
-    "€ 310,00"
+    "Eric Pothoven",
+    "6",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -879,8 +855,32 @@
     "25-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "9",
+    "5",
     "€ 225,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Jaarrekening lezen voor de financieel adviseur",
+    "27-01-2027",
+    "Hoevelaken",
+    "Jan Buis",
+    "9",
+    "€ 235,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Workshop Risicogericht adviseren van MKB bedrijven",
+    "28-01-2027",
+    "Hoevelaken",
+    "Joost Schipaanboord",
+    "10",
+    "€ 310,00"
    ],
    "summary": ""
   },
@@ -891,7 +891,7 @@
     "28-01-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "4",
+    "6",
     "€ 310,00"
    ],
    "summary": ""
@@ -903,8 +903,20 @@
     "28-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "5",
+    "0",
     "€ 235,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Zakelijk Financieren Inzicht en Toepassing",
+    "29-01-2027",
+    "Hoevelaken",
+    "Jan Buis",
+    "10",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -917,6 +929,18 @@
     "Anita Hol-Bubeck",
     "9",
     "€ 235,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "02-02-2027",
+    "Hoevelaken",
+    "Eric Pothoven",
+    "4",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -939,8 +963,20 @@
     "04-02-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "10",
+    "4",
     "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Zakelijk Financieren Analyse en Structurering",
+    "05-02-2027",
+    "Hoevelaken",
+    "Jan Buis",
+    "10",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -951,7 +987,7 @@
     "08-02-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "8",
+    "5",
     "€ 235,00"
    ],
    "summary": ""
@@ -963,7 +999,7 @@
     "11-02-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "13",
+    "12",
     "€ 225,00"
    ],
    "summary": ""
@@ -975,8 +1011,20 @@
     "18-02-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "7",
+    "6",
     "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Opleiding Wwft & Sanctiewet",
+    "01-03-2027",
+    "Hoevelaken",
+    "Robert-Jan van Loon",
+    "9",
+    "€ 235,00"
    ],
    "summary": ""
   },
@@ -999,7 +1047,7 @@
     "09-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "10",
+    "8",
     "€ 310,00"
    ],
    "summary": ""
@@ -1025,6 +1073,18 @@
     "Anita Hol-Bubeck",
     "8",
     "€ 245,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Opleiding Wwft & Sanctiewet",
+    "25-03-2027",
+    "Eindhoven Van der Valk",
+    "Robert-Jan van Loon",
+    "9",
+    "€ 235,00"
    ],
    "summary": ""
   },
@@ -1059,7 +1119,7 @@
     "20-05-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "10",
+    "9",
     "€ 310,00"
    ],
    "summary": ""
