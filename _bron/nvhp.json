@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T19:07:27.365Z",
+ "bijgewerkt": "2026-12-10T21:03:43.874Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -215,7 +215,7 @@
    "tijd": "13:15–17:00",
    "loc": "Heerenveen",
    "doc": "Rob Timmermans",
-   "plaatsen": 0
+   "plaatsen": 1
   },
   {
    "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
@@ -327,7 +327,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Rob Timmermans",
-   "plaatsen": 0
+   "plaatsen": 1
   },
   {
    "t": "Actualiteiten",
@@ -343,7 +343,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Reinier Gunneman",
-   "plaatsen": 0
+   "plaatsen": 1
   },
   {
    "t": "Financiering buiten gedragscode",
@@ -415,7 +415,7 @@
    "tijd": "09:15–13:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 14
+   "plaatsen": 13
   },
   {
    "t": "Actualiteiten",
@@ -423,15 +423,7 @@
    "tijd": "13:15–17:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 5
-  },
-  {
-   "t": "De Nieuwe pensioenwet",
-   "d": "2026-12-18",
-   "tijd": "13:15–17:00",
-   "loc": "De Bonte Wever Assen",
-   "doc": "Frank Paalman",
-   "plaatsen": 19
+   "plaatsen": 4
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -455,7 +447,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Monique Londema Trainer en Opleider",
-   "plaatsen": 2
+   "plaatsen": 7
   },
   {
    "t": "Inventariseren fiscaal verleden 2026",
@@ -463,7 +455,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Eric Bastiaan Pothoven",
-   "plaatsen": 16
+   "plaatsen": 15
   },
   {
    "t": "Estate Planning in Box 3",
