@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10T21:03:43.874Z",
+ "bijgewerkt": "2026-12-11T22:08:17.730Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -178,22 +178,6 @@
  ],
  "data": [
   {
-   "t": "Senioren en Overwaarde",
-   "d": "2026-12-10",
-   "tijd": "09:15–13:00",
-   "loc": "Ridderkerk",
-   "doc": "Frank Paalman",
-   "plaatsen": 0
-  },
-  {
-   "t": "Hypotheken en Vermogen: alles over Box 3",
-   "d": "2026-12-10",
-   "tijd": "13:15–17:00",
-   "loc": "Ridderkerk",
-   "doc": "Frank Paalman",
-   "plaatsen": 0
-  },
-  {
    "t": "Beleggen voor de Hypothecair Planner",
    "d": "2026-12-11",
    "tijd": "09:15–13:00",
@@ -215,7 +199,7 @@
    "tijd": "13:15–17:00",
    "loc": "Heerenveen",
    "doc": "Rob Timmermans",
-   "plaatsen": 1
+   "plaatsen": 2
   },
   {
    "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
@@ -255,7 +239,7 @@
    "tijd": "09:15–13:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Frank Paalman",
-   "plaatsen": 13
+   "plaatsen": 12
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -271,7 +255,7 @@
    "tijd": "13:15–17:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Jan Kilkens",
-   "plaatsen": 5
+   "plaatsen": 4
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -375,7 +359,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 5
+   "plaatsen": 3
   },
   {
    "t": "Actualiteiten",
@@ -391,7 +375,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 4
+   "plaatsen": 5
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -399,7 +383,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 7
+   "plaatsen": 6
   },
   {
    "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
@@ -423,7 +407,7 @@
    "tijd": "13:15–17:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 4
+   "plaatsen": 3
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -471,7 +455,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 19
+   "plaatsen": 18
   }
  ]
 }
