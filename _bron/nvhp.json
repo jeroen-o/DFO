@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T20:05:38.638Z",
+ "bijgewerkt": "2026-12-14T20:07:18.614Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -271,7 +271,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Rob Timmermans",
-   "plaatsen": 1
+   "plaatsen": 0
   },
   {
    "t": "Actualiteiten",
@@ -335,7 +335,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 5
+   "plaatsen": 4
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -351,7 +351,7 @@
    "tijd": "13:15–17:00",
    "loc": "Ridderkerk",
    "doc": "Jasper Korrel",
-   "plaatsen": 8
+   "plaatsen": 9
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -391,7 +391,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Monique Londema Trainer en Opleider",
-   "plaatsen": 7
+   "plaatsen": 5
   },
   {
    "t": "Inventariseren fiscaal verleden 2026",
@@ -399,15 +399,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Eric Bastiaan Pothoven",
-   "plaatsen": 15
-  },
-  {
-   "t": "Estate Planning in Box 3",
-   "d": "2026-12-22",
-   "tijd": "13:15–17:00",
-   "loc": "Hoevelaken",
-   "doc": "Harry van Houdt",
-   "plaatsen": 12
+   "plaatsen": 11
   },
   {
    "t": "Hypotheken en Vermogen: alles over Box 3",
@@ -415,7 +407,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 18
+   "plaatsen": 4
   }
  ]
 }

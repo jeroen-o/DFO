@@ -313,7 +313,7 @@
   {
    "href": "/cursus/financiering-privewoning-van-de-ondernemer",
    "cols": [
-    "Training: Bereken het toetsinkomen van een ondernemer voor zijn woning hypotheek",
+    "Training: Bereken het toetsinkomen van een ondernemer voor zijn woninghypotheek",
     "Eendaagse training",
     "Bedrijfsvoering",
     "€ 235,00"
@@ -755,35 +755,11 @@
   {
    "href": null,
    "cols": [
-    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
-    "08-12-2026",
-    "Hoevelaken",
-    "Eric Pothoven",
-    "6",
-    "€ 350,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
-    "Jaarrekening lezen voor de financieel adviseur",
-    "11-12-2026",
-    "Hoevelaken",
-    "Jan Buis",
-    "0",
-    "€ 235,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Opleiding Wwft & Sanctiewet",
     "14-12-2026",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "4",
+    "3",
     "€ 235,00"
    ],
    "summary": ""
@@ -795,7 +771,7 @@
     "15-12-2026",
     "Hoevelaken",
     "Jan Buis",
-    "5",
+    "3",
     "€ 235,00"
    ],
    "summary": ""
@@ -807,7 +783,7 @@
     "17-12-2026",
     "Online",
     "Jurjen Oosterbaan Martinius",
-    "8",
+    "6",
     "€ 105,00"
    ],
    "summary": ""
@@ -819,20 +795,8 @@
     "17-12-2026",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "10",
+    "9",
     "€ 282,50"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
-    "Leergang Hypothecair Planner",
-    "13-01-2027",
-    "Hoevelaken",
-    "Monique Londema",
-    "6",
-    "€ 2.400,00"
    ],
    "summary": ""
   },
@@ -843,7 +807,7 @@
     "21-01-2027",
     "Hoevelaken",
     "Eric Pothoven",
-    "6",
+    "5",
     "€ 350,00"
    ],
    "summary": ""
@@ -875,6 +839,18 @@
   {
    "href": null,
    "cols": [
+    "Workshop Verkeersrecht (basis)",
+    "28-01-2027",
+    "Hoevelaken",
+    "Anita Hol-Bubeck",
+    "5",
+    "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
     "Workshop Risicogericht adviseren van MKB bedrijven",
     "28-01-2027",
     "Hoevelaken",
@@ -887,23 +863,11 @@
   {
    "href": null,
    "cols": [
-    "Workshop Verkeersrecht (basis)",
-    "28-01-2027",
-    "Hoevelaken",
-    "Anita Hol-Bubeck",
-    "6",
-    "€ 310,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Opleiding Wwft & Sanctiewet",
     "28-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "0",
+    "1",
     "€ 235,00"
    ],
    "summary": ""
@@ -916,6 +880,18 @@
     "Hoevelaken",
     "Jan Buis",
     "10",
+    "€ 350,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Verdiepingscursus Fiscaal Paspoort: van kunnen naar beheersen",
+    "02-02-2027",
+    "Hoevelaken",
+    "Eric Pothoven",
+    "1",
     "€ 350,00"
    ],
    "summary": ""
@@ -947,23 +923,11 @@
   {
    "href": null,
    "cols": [
-    "Verdiepingscursus Fiscaal Paspoort: van kunnen naar beheersen",
-    "02-02-2027",
-    "Hoevelaken",
-    "Eric Pothoven",
-    "4",
-    "€ 350,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Schade Boost dag",
     "04-02-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "4",
+    "5",
     "€ 310,00"
    ],
    "summary": ""
@@ -987,7 +951,7 @@
     "08-02-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "5",
+    "1",
     "€ 235,00"
    ],
    "summary": ""
@@ -1011,7 +975,7 @@
     "18-02-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "6",
+    "5",
     "€ 310,00"
    ],
    "summary": ""
@@ -1023,7 +987,7 @@
     "01-03-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "9",
+    "10",
     "€ 235,00"
    ],
    "summary": ""
@@ -1035,7 +999,7 @@
     "02-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "18",
+    "10",
     "€ 2.095,00"
    ],
    "summary": ""
@@ -1059,7 +1023,7 @@
     "11-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "9",
+    "8",
     "€ 1.047,50"
    ],
    "summary": ""
@@ -1079,11 +1043,23 @@
   {
    "href": null,
    "cols": [
+    "Leergang Hypothecair Planner",
+    "19-03-2027",
+    "Hoevelaken",
+    "Monique Londema",
+    "4",
+    "€ 2.400,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
     "Opleiding Wwft & Sanctiewet",
     "25-03-2027",
     "Eindhoven Van der Valk",
     "Robert-Jan van Loon",
-    "9",
+    "4",
     "€ 235,00"
    ],
    "summary": ""
