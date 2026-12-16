@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T01:23:55.693Z",
+ "bijgewerkt": "2026-12-16T16:08:13.916Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -239,7 +239,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 3
+   "plaatsen": 2
   },
   {
    "t": "Actualiteiten",
@@ -263,7 +263,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 5
+   "plaatsen": 6
   },
   {
    "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
@@ -279,7 +279,7 @@
    "tijd": "09:15–13:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 13
+   "plaatsen": 12
   },
   {
    "t": "Actualiteiten",
@@ -287,7 +287,7 @@
    "tijd": "13:15–17:00",
    "loc": "De Bonte Wever Assen",
    "doc": "Rob Timmermans",
-   "plaatsen": 3
+   "plaatsen": 2
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -311,7 +311,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Monique Londema Trainer en Opleider",
-   "plaatsen": 4
+   "plaatsen": 2
   },
   {
    "t": "Inventariseren fiscaal verleden 2026",
@@ -327,7 +327,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 3
+   "plaatsen": 2
   }
  ]
 }
