@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T16:08:13.916Z",
+ "bijgewerkt": "2026-12-17T11:49:58.062Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -178,44 +178,12 @@
  ],
  "data": [
   {
-   "t": "AI Onderhoud en Nazorg",
-   "d": "2026-12-16",
-   "tijd": "09:15–13:00",
-   "loc": "Hoevelaken",
-   "doc": "Reinier Gunneman",
-   "plaatsen": 0
-  },
-  {
-   "t": "Hypotheekmaster 2026",
-   "d": "2026-12-16",
-   "tijd": "09:15–13:00",
-   "loc": "Hoevelaken",
-   "doc": "Rob Timmermans",
-   "plaatsen": 0
-  },
-  {
-   "t": "Actualiteiten",
-   "d": "2026-12-16",
-   "tijd": "13:15–17:00",
-   "loc": "Hoevelaken",
-   "doc": "Rob Timmermans",
-   "plaatsen": 0
-  },
-  {
-   "t": "AI Gespreksverslagen",
-   "d": "2026-12-16",
-   "tijd": "13:15–17:00",
-   "loc": "Hoevelaken",
-   "doc": "Reinier Gunneman",
-   "plaatsen": 3
-  },
-  {
    "t": "Financiering buiten gedragscode",
    "d": "2026-12-17",
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 2
+   "plaatsen": 8
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -239,7 +207,7 @@
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 2
+   "plaatsen": 0
   },
   {
    "t": "Actualiteiten",
@@ -255,7 +223,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Jan Kilkens",
-   "plaatsen": 4
+   "plaatsen": 10
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -263,7 +231,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Frank Paalman",
-   "plaatsen": 6
+   "plaatsen": 0
   },
   {
    "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
