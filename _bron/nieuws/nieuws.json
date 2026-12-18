@@ -1,6 +1,42 @@
 {
- "bijgewerkt": "2026-12-17T11:48:33.065Z",
+ "bijgewerkt": "2026-12-18T11:29:25.530Z",
  "items": [
+  {
+   "d": "2026-12-18",
+   "t": "Het AFM-loket is uit voorzorg tijdelijk offline gehaald",
+   "u": "https://www.adfiz.nl/nieuws/het-afm-loket-is-uit-voorzorg-tijdelijk-offline-gehaald/",
+   "x": "Het AFM-loket is uit voorzorg tijdelijk offline gehaald vanwege een kwetsbaarheid in de software van Microsoft.",
+   "bron": "Adfiz",
+   "home": "https://www.adfiz.nl/",
+   "opgehaald": "2026-12-18"
+  },
+  {
+   "t": "DNB presenteert uitkomsten van themaonderzoek datamanagement bij verzekeraars",
+   "u": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/dnb-presenteert-uitkomsten-van-themaonderzoek-datamanagement-bij-verzekeraars/",
+   "d": "2026-12-18",
+   "x": "Datamanagement staat al jarenlang op de agenda van de financiële sector. Toch blijkt uit het themaonderzoek van DNB uit 2026 dat veel verzekeraars nog belangrijke stappen moeten zetten.",
+   "bron": "DNB",
+   "home": "https://www.dnb.nl/",
+   "opgehaald": "2026-12-18"
+  },
+  {
+   "t": "Verbond verwelkomt plan voor verplichte elektrakeuring in veestallen",
+   "u": "https://www.verzekeraars.nl/publicaties/actueel/verbond-verwelkomt-plan-voor-verplichte-elektrakeuring-in-veestallen",
+   "d": "2026-12-18",
+   "x": "",
+   "bron": "Verbond van Verzekeraars",
+   "home": "https://www.verzekeraars.nl/",
+   "opgehaald": "2026-12-18"
+  },
+  {
+   "t": "Monetary policy decisions",
+   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "d": "2026-12-17",
+   "x": "",
+   "bron": "ECB",
+   "home": "https://www.ecb.europa.eu/",
+   "opgehaald": "2026-12-18"
+  },
   {
    "d": "2026-12-17",
    "t": "Kifid gaat informatieplicht schadeverzekeraars actief toetsen",
@@ -9,6 +45,33 @@
    "bron": "Kifid",
    "home": "https://www.kifid.nl/",
    "opgehaald": "2026-12-17"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Terugblik: Hart voor het Landelijk Gebied - 18 november 2026",
+   "u": "https://www.nvm.nl/nieuws/2026/terugblik-hart-voor-het-landelijk-gebied-18-november-2026/",
+   "x": "Op 18 november kwamen in Bunnik ruim 160 mensen uit beleid en praktijk bijeen tijdens het event “Hart voor het Landelijk Gebied”. Centraal stond de vraag hoe landinrichting kan helpen om de verschillende opgaven in een gebied in samenhang aan te pakken.",
+   "bron": "NVM",
+   "home": "https://www.nvm.nl/",
+   "opgehaald": "2026-12-18"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Handelingskader: bewoners recreatiewoningen ‘van dak naar dak’",
+   "u": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/handelingskader-bewoners-recreatiewoningen-van-dak-naar-dak",
+   "x": "Mensen die permanent wonen in een recreatiewoning mogen nooit zomaar op straat komen te staan. In schrijnende situaties gaan mensen van ‘dak naar dak’. Gemeenten ondersteunen bewoners in zo’n geval bij het zoeken naar een passende oplossing....",
+   "bron": "Rijksoverheid",
+   "home": "https://www.rijksoverheid.nl/",
+   "opgehaald": "2026-12-18"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "SIVI AFS Magazine nummer 13 is uit!",
+   "u": "https://www.sivi.org/actueel/sivi-afs-magazine-nummer-13-is-uit/",
+   "x": "In deze 13e editie van het SIVI AFS Magazine staat het thema 'Vernieuwing van protocollen binnen SIVI AFS' centraal. Hoe zorgen we dat de SIVI AFS-protocollen blijven aansluiten op de praktijk?",
+   "bron": "SIVI",
+   "home": "https://www.sivi.org/",
+   "opgehaald": "2026-12-18"
   },
   {
    "t": "“Hoe kom je bij Eva Jinek aan tafel?”",
@@ -3536,69 +3599,6 @@
    "x": "Van Hoofddorp naar internationale consultancy Jermo groeide op in Hoofddorp en is één van een twee-eiige drieling. Na zijn studie aan de Vrije Universiteit Amsterdam vervolgde hij zijn opleiding aan de Ludwig Maximilian Universität (LMU) in München.",
    "bron": "HDN",
    "home": "https://www.hdn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Even voorstellen: Lenneke van Lunteren",
-   "u": "https://hdn.nl/blog/even-voorstellen-lenneke-van-lunteren/",
-   "d": "2026-07-02",
-   "x": "Wie ben je en wat heb je hiervoor gedaan? “Ik ben Lenneke van Lunteren en binnen HDN ga ik me bezighouden met het ondersteunen en verder ontwikkelen van de HDN-standaard en IBL. Daarnaast draai ik mee in initiatieven zoals met ECH.",
-   "bron": "HDN",
-   "home": "https://www.hdn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "SIVI AFS-release juli 2026",
-   "u": "https://www.sivi.org/actueel/sivi-afs-release-juli-2026/",
-   "d": "2026-07-02",
-   "x": "Samenvatting van de maandelijks release notes voor AFD 1.0, AFD 2.0 en het SIVI API-raamwerk.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Pensioenketen scherpt gezamenlijke koers aan",
-   "u": "https://www.sivi.org/actueel/pensioenketen-scherpt-gezamenlijke-koers-aan/",
-   "d": "2026-07-02",
-   "x": "Hoe zorgen we ervoor dat pensioengegevens eenvoudiger kunnen worden uitgewisseld, adviseurs beter worden ondersteund en deelnemers meer regie krijgen over hun pensioen? Die vraag stond centraal tijdens het Ketenoverleg Pensioen van 11 juni.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Prijsindex en aantallen vakantiewoningen op vakantieparken, 2019-2025",
-   "u": "https://www.cbs.nl/nl-nl/maatwerk/2026/27/prijsindex-en-aantallen-vakantiewoningen-op-vakantieparken-2019-2025",
-   "d": "2026-07-01",
-   "x": "In samenwerking met het Kadaster heeft het CBS onderzoek gedaan naar de prijsontwikkelingen in de markt voor vakantiewoningen. Hieruit is de prijsindex vakantiewoningen gekomen. De prijsindex vakantiewoningen is onderdeel van de wijdere Monitor Vakantieparken door Kadaster.",
-   "bron": "CBS",
-   "home": "https://www.cbs.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Artikel VVP Special: On demand toegang tot polisgegevens",
-   "u": "https://www.sivi.org/actueel/artikel-vvp-special-on-demand-toegang-tot-polisgegevens/",
-   "d": "2026-07-01",
-   "x": "In de nieuwste VVP Special Slimmer Klantbeheer beschrijft Ruud van Bommel, ketenmanager Intermediaire Distributie bij SIVI, hoe de markt werkt aan een nieuwe service voor het gestandaardiseerd raadplegen van polisgegevens en polisdocumenten via API’s.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "SIVI AFS Magazine nummer 12 is uit!",
-   "u": "https://www.sivi.org/actueel/sivi-afs-magazine-nummer-12-is-uit/",
-   "d": "2026-06-30",
-   "x": "In deze twaalfde editie van het SIVI AFS Magazine staat het thema Makkelijker werken met AFD centraal. De focus ligt op meer eenduidigheid, betere vindbaarheid en toegankelijkere tooling voor gebruikers van het AFD.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "d": "2026-06-29",
-   "t": "BKR pleit voor sterker kredietstelsel tijdens rondetafelgesprek Tweede Kamer",
-   "u": "https://www.bkr.nl/nl/persberichten/bkr-pleit-voor-sterker-kredietstelsel-tijdens-rondetafelgesprek-tweede-kamer",
-   "x": "",
-   "bron": "BKR",
-   "home": "https://www.bkr.nl/",
    "opgehaald": "2026-11-07"
   }
  ]
