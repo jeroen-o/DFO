@@ -1,6 +1,15 @@
 {
- "bijgewerkt": "2026-12-18T11:29:25.530Z",
+ "bijgewerkt": "2026-12-19T10:55:05.113Z",
  "items": [
+  {
+   "t": "DFO Signalen week 51 – 2026",
+   "u": "https://www.dfosignalen.nl/nieuwsbrief-dfo-signalen/nieuwsbrief-dfo-signalen-week-51-2026/",
+   "d": "2026-12-20",
+   "x": "",
+   "bron": "DFO Signalen",
+   "home": "https://www.dfosignalen.nl/",
+   "opgehaald": "2026-12-19"
+  },
   {
    "d": "2026-12-18",
    "t": "Het AFM-loket is uit voorzorg tijdelijk offline gehaald",
@@ -20,6 +29,24 @@
    "opgehaald": "2026-12-18"
   },
   {
+   "t": "Waarom de ECB de rente heeft verhoogd",
+   "u": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/waarom-de-ecb-de-rente-heeft-verhoogd/",
+   "d": "2026-12-18",
+   "x": "De Europese Centrale Bank (ECB) heeft de rente in december verhoogd naar 2,75%. De inflatie zal naar verwachting voorlopig hoog blijven, vooral door de hoge energieprijzen.",
+   "bron": "DNB",
+   "home": "https://www.dnb.nl/",
+   "opgehaald": "2026-12-19"
+  },
+  {
+   "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "u": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "d": "2026-12-18",
+   "x": "",
+   "bron": "ECB",
+   "home": "https://www.ecb.europa.eu/",
+   "opgehaald": "2026-12-19"
+  },
+  {
    "t": "Verbond verwelkomt plan voor verplichte elektrakeuring in veestallen",
    "u": "https://www.verzekeraars.nl/publicaties/actueel/verbond-verwelkomt-plan-voor-verplichte-elektrakeuring-in-veestallen",
    "d": "2026-12-18",
@@ -27,6 +54,15 @@
    "bron": "Verbond van Verzekeraars",
    "home": "https://www.verzekeraars.nl/",
    "opgehaald": "2026-12-18"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Actualiseren woondeals moet woningbouw aanjagen",
+   "u": "https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/12/18/actualiseren-woondeals-moet-woningbouw-aanjagen",
+   "x": "Rijk, provincies en gemeenten actualiseren de woondeals om de woningbouw te versnellen. De nieuwe afspraken lopen tot 2036.",
+   "bron": "Volkshuisvesting Nederland",
+   "home": "https://www.volkshuisvestingnederland.nl/",
+   "opgehaald": "2026-12-19"
   },
   {
    "t": "Monetary policy decisions",
@@ -3563,42 +3599,6 @@
    "x": "Ontdek wat betaalbare koop inhoudt binnen de Wet Versterking regie volkshuisvesting en hoe speculatie met woningen wordt tegengegaan.",
    "bron": "SVn",
    "home": "https://www.svn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Solo Kopers brengen recordbedrag aan eigen geld mee voor koopwoning",
-   "u": "https://hdn.nl/nieuws/solo-kopers-brengen-recordbedrag-aan-eigen-geld-mee-voor-koopwoning/",
-   "d": "2026-07-07",
-   "x": "De Meern – 7 juli 2026 Nederlandse hypotheekmarkt keerde in het tweede kwartaal van 2026 terug naar een rustiger niveau. Via het HDN Platform werden 132.877 hypotheekaanvragen verzonden, bijna 5% minder dan in dezelfde periode vorig jaar.",
-   "bron": "HDN",
-   "home": "https://www.hdn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Weer minder nieuwbouwwoningen verkocht",
-   "u": "https://www.cbs.nl/nl-nl/nieuws/2026/28/weer-minder-nieuwbouwwoningen-verkocht",
-   "d": "2026-07-06",
-   "x": "",
-   "bron": "CBS",
-   "home": "https://www.cbs.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Judith van Beek-Toet nieuwe directeur van HDN",
-   "u": "https://hdn.nl/persbericht/judith-van-beek-toet-nieuwe-directeur-van-hdn/",
-   "d": "2026-07-06",
-   "x": "Judith van Beek-Toet nieuwe directeur van The post Judith van Beek-Toet nieuwe directeur van HDN appeared first on hdn .",
-   "bron": "HDN",
-   "home": "https://www.hdn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Even voorstellen: Jermo van Katwijk",
-   "u": "https://hdn.nl/blog/even-voorstellen-jermo-van-katwijk/",
-   "d": "2026-07-02",
-   "x": "Van Hoofddorp naar internationale consultancy Jermo groeide op in Hoofddorp en is één van een twee-eiige drieling. Na zijn studie aan de Vrije Universiteit Amsterdam vervolgde hij zijn opleiding aan de Ludwig Maximilian Universität (LMU) in München.",
-   "bron": "HDN",
-   "home": "https://www.hdn.nl/",
    "opgehaald": "2026-11-07"
   }
  ]
