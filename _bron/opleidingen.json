@@ -91,6 +91,16 @@
    "summary": "Volg de workshop Clausules Polisvoorwaarden Zakelijke Schadeverzekeringen en leer de belangrijkste clausules herkennen, beoordelen en toepassen. Vergroot je kennis met praktijkvoorbeelden en geef beter onderbouwd advies aan zakelijke klanten."
   },
   {
+   "href": "/cursus/dfo-avondcollege-training-acception",
+   "cols": [
+    "DFO Avondcollege: Training Acception",
+    "Eendaagse training",
+    "",
+    "€ 122,50"
+   ],
+   "summary": ""
+  },
+  {
    "href": "/cursus/dfo-compliance-het-hele-afm-vergunningentraject-doorgenomen-in-een-dagdeel",
    "cols": [
     "DFO Compliance: Het hele AFM vergunningentraject doorgenomen in een dagdeel",
@@ -241,16 +251,6 @@
    "summary": "Volg de Opleiding Particulier Schade en leer schaderisico's van particuliere klanten herkennen, analyseren en vertalen naar passend verzekeringsadvies. Werk praktijkgericht met realistische casussen en vergroot je adviesvaardigheden."
   },
   {
-   "href": "/cursus/opleiding-wwft-sanctiewet",
-   "cols": [
-    "Opleiding Wwft & Sanctiewet",
-    "Eendaagse training",
-    "Bedrijfsvoering",
-    "€ 235,00"
-   ],
-   "summary": ""
-  },
-  {
    "href": "/cursus/training-orv-maak-het-verschil-voor-je-klant",
    "cols": [
     "ORV | Praktische training Impact van overlijden: Hoe kan jij als adviseur van waarde zijn met gerichte oplossingen",
@@ -289,6 +289,16 @@
     "€ 235,00"
    ],
    "summary": "Volg de Training ORV en ontdek de rol van de overlijdensrisicoverzekering binnen financieel advies. Leer over erfrecht, testamenten, nalatenschappen en de financiële gevolgen van overlijden aan de hand van praktijkcasussen."
+  },
+  {
+   "href": "/cursus/opleiding-wwft-sanctiewet",
+   "cols": [
+    "Training Wwft & Sanctiewet",
+    "Eendaagse training",
+    "Bedrijfsvoering",
+    "€ 235,00"
+   ],
+   "summary": ""
   },
   {
    "href": "/cursus/training-wwft-wij-helpen-jou-om-moeilijke-dingen-makkelijker-te-maken",
@@ -739,64 +749,30 @@
     "€ 350,00"
    ],
    "summary": ""
-  },
-  {
-   "href": "/cursus/zakelijk-financieren-inzicht-en-toepassing",
-   "cols": [
-    "Zakelijk Financieren Inzicht en Toepassing",
-    "Eendaagse training",
-    "Hypotheken",
-    "€ 350,00"
-   ],
-   "summary": ""
   }
  ],
  "evenementen": [
   {
    "href": null,
    "cols": [
-    "Opleiding Wwft & Sanctiewet",
-    "14-12-2026",
+    "DFO Avondcollege: Training Acception",
+    "29-12-2026",
     "Hoevelaken",
-    "Robert-Jan van Loon",
-    "3",
-    "€ 235,00"
+    "Jeroen Oversteegen",
+    "10",
+    "€ 122,50"
    ],
    "summary": ""
   },
   {
    "href": null,
    "cols": [
-    "Jaarrekening lezen voor de financieel adviseur",
-    "15-12-2026",
+    "DFO Avondcollege: Training Acception",
+    "12-01-2027",
     "Hoevelaken",
-    "Jan Buis",
-    "3",
-    "€ 235,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
-    "Webinar actualiteiten",
-    "17-12-2026",
-    "Online",
-    "Jurjen Oosterbaan Martinius",
-    "6",
-    "€ 105,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
-    "Het hele AFM vergunningentraject doorgenomen in een dagdeel",
-    "17-12-2026",
-    "Hoevelaken",
-    "Robert-Jan van Loon",
-    "9",
-    "€ 282,50"
+    "Jeroen Oversteegen",
+    "10",
+    "€ 122,50"
    ],
    "summary": ""
   },
@@ -819,7 +795,7 @@
     "25-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "5",
+    "3",
     "€ 225,00"
    ],
    "summary": ""
@@ -839,6 +815,18 @@
   {
    "href": null,
    "cols": [
+    "Workshop Risicogericht adviseren van MKB bedrijven",
+    "28-01-2027",
+    "Hoevelaken",
+    "Joost Schipaanboord",
+    "10",
+    "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
     "Workshop Verkeersrecht (basis)",
     "28-01-2027",
     "Hoevelaken",
@@ -851,12 +839,12 @@
   {
    "href": null,
    "cols": [
-    "Workshop Risicogericht adviseren van MKB bedrijven",
+    "DFO Avondcollege: Training Acception",
     "28-01-2027",
     "Hoevelaken",
-    "Joost Schipaanboord",
-    "10",
-    "€ 310,00"
+    "Jeroen Oversteegen",
+    "9",
+    "€ 122,50"
    ],
    "summary": ""
   },
@@ -915,7 +903,7 @@
     "02-02-2027",
     "Hoevelaken",
     "Eric Pothoven",
-    "4",
+    "2",
     "€ 350,00"
    ],
    "summary": ""
@@ -963,8 +951,20 @@
     "11-02-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "12",
+    "9",
     "€ 225,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "18-02-2027",
+    "Hoevelaken",
+    "Eric Pothoven",
+    "10",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -999,7 +999,7 @@
     "02-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "10",
+    "9",
     "€ 2.095,00"
    ],
    "summary": ""
@@ -1035,7 +1035,7 @@
     "18-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "8",
+    "7",
     "€ 245,00"
    ],
    "summary": ""
@@ -1049,6 +1049,42 @@
     "Monique Londema",
     "4",
     "€ 2.400,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "23-03-2027",
+    "Hoevelaken",
+    "Eric Pothoven",
+    "10",
+    "€ 350,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Verdiepingscursus Fiscaal Paspoort: van kunnen naar beheersen",
+    "23-03-2027",
+    "Hoevelaken",
+    "Eric Pothoven",
+    "10",
+    "€ 350,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "25-03-2027",
+    "Eindhoven",
+    "Eric Pothoven",
+    "10",
+    "€ 350,00"
    ],
    "summary": ""
   },
@@ -1095,7 +1131,7 @@
     "20-05-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "9",
+    "7",
     "€ 310,00"
    ],
    "summary": ""
