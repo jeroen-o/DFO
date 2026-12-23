@@ -1,6 +1,33 @@
 {
- "bijgewerkt": "2026-12-22T12:55:49.811Z",
+ "bijgewerkt": "2026-12-23T12:27:38.722Z",
  "items": [
+  {
+   "d": "2026-12-23",
+   "t": "Webinar terugkijken: Energiehubs, wat moet je als adviseur weten?",
+   "u": "https://www.adfiz.nl/nieuws/webinar-terugkijken-energiehubs-wat-moet-je-als-adviseur-weten/",
+   "x": "Onlangs organiseerden we samen met Nationale-Nederlanden een webinar over energiehubs: hoe werkt het? Welke risico's kent het? En hoe maak je die verzekerbaar? Het webinar kun je nu terugkijken.",
+   "bron": "Adfiz",
+   "home": "https://www.adfiz.nl/",
+   "opgehaald": "2026-12-23"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "ESG-sectorstandaarden vanaf 2027 onder beheer van SIVI",
+   "u": "https://www.sivi.org/actueel/esg-sectorstandaarden-vanaf-2027-onder-beheer-van-sivi/",
+   "x": "Vanaf 1 januari 2027 neemt SIVI het beheer en onderhoud van de Nederlandse ESG-rapportagestandaarden over. Hierover zijn afspraken gemaakt met het Verbond van Verzekeraars. Lees meer over de nieuwe verantwoordelijkheid van SIVI.",
+   "bron": "SIVI",
+   "home": "https://www.sivi.org/",
+   "opgehaald": "2026-12-23"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Ketenoverleg Pensioen: van standaardisatie naar praktische toepassing",
+   "u": "https://www.sivi.org/actueel/ketenoverleg-pensioen-eerste-resultaten-datakwaliteit-en-afd-2-0-brengen-praktische-toepassingen-dichterbij/",
+   "x": "Kernpunten: het Sectorbestuur Leven start het PPA-project formeel per 1 januari 2027, de werkgroep Gestandaardiseerde Data & Datakwaliteit Pensioen presenteerde de eerste resultaten en de eerste uitbreiding van AFD 2.0 met pensioengegevens wordt begin 2027 verwacht.",
+   "bron": "SIVI",
+   "home": "https://www.sivi.org/",
+   "opgehaald": "2026-12-23"
+  },
   {
    "d": "2026-12-22",
    "t": "Publicatie in VVP over de Pseudonimisator",
@@ -63,6 +90,15 @@
    "bron": "DNB",
    "home": "https://www.dnb.nl/",
    "opgehaald": "2026-12-22"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+   "u": "https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en",
+   "x": "The Joint Board of Appeal of the European Supervisory Authorities has dismissed an appeal brought by InterXion HeadQuarters B.V., acting on behalf of itself and its subsidiaries. This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal.",
+   "bron": "EIOPA",
+   "home": "https://www.eiopa.europa.eu/",
+   "opgehaald": "2026-12-23"
   },
   {
    "d": "2026-12-21",
@@ -3563,42 +3599,6 @@
    "x": "De Meern – 3 augustus 2026 Via HDN kwamen in juli 55.018 hypotheekaanvragen binnen. Daarmee behoort juli, na maart, opnieuw tot de drukste hypotheekmaand van 2026. Dat is 1% meer dan juli vorig jaar. Binnen de markt is wel een duidelijke verschuiving zichtbaar.",
    "bron": "HDN",
    "home": "https://www.hdn.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "SIVI AFS-release augustus 2026",
-   "u": "https://www.sivi.org/actueel/sivi-afs-release-augustus-2026/",
-   "d": "2026-08-03",
-   "x": "Samenvatting van de maandelijks release notes voor AFD 1.0, AFD 2.0 en het SIVI API-raamwerk.",
-   "bron": "SIVI",
-   "home": "https://www.sivi.org/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "d": "2026-08-01",
-   "t": "Vuurwerkverbod: let op mogelijke verzekeringseis voor verenigingen en stichtingen",
-   "u": "https://www.adfiz.nl/nieuws/vuurwerkverbod-let-op-mogelijke-verzekeringseis-voor-verenigingen-en-stichtingen/",
-   "x": "Vanaf de komende jaarwisseling is het afsteken van consumentenvuurwerk verboden. Verenigingen en stichtingen kunnen onder strikte voorwaarden een ontheffing aanvragen. Daarbij kan ook een aansprakelijkheidsverzekering worden verlangd.",
-   "bron": "Adfiz",
-   "home": "https://www.adfiz.nl/",
-   "opgehaald": "2026-11-24"
-  },
-  {
-   "t": "Olieprijs omhoog, rente onveranderd: waarom laat de ECB de rente gelijk?",
-   "u": "https://www.dnb.nl/algemeen-nieuws/achtergrond-2026/olieprijs-omhoog-rente-onveranderd-waarom-laat-de-ecb-de-rente-gelijk/",
-   "d": "2026-07-29",
-   "x": "Geopolitieke spanningen zorgden de afgelopen maanden voor onrust op de oliemarkt. Dat kan gevolgen hebben voor inflatie. Toch liet de ECB de rente in juli onveranderd op 2,25%. In dit artikel leggen we uit waarom.",
-   "bron": "DNB",
-   "home": "https://www.dnb.nl/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Transitierapportage voor verzekeraars en PPI's 2026 (uiterlijk 26 augustus)",
-   "u": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q3/transitierapportage-voor-verzekeraars-en-ppi-s-2026-uiterlijk-26-augustus/",
-   "d": "2026-07-29",
-   "x": "Uiterlijk 26 augustus 2026 moeten levensverzekeraars en premiepensioeninstellingen (ppi's) een transitierapportage inleveren bij DNB. Vanaf 29 juli kunnen zij deze rapportage indienen via DLR.",
-   "bron": "DNB",
-   "home": "https://www.dnb.nl/",
    "opgehaald": "2026-11-07"
   }
  ]
