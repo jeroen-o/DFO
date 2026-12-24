@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23T12:29:07.174Z",
+ "bijgewerkt": "2026-12-24T12:38:32.414Z",
  "cursussen": [
   {
    "t": "3 daagse Leergang Financieel Relatie Adviseur",
@@ -199,7 +199,7 @@
    "tijd": "13:15–17:00",
    "loc": "Hoevelaken",
    "doc": "Rob Timmermans",
-   "plaatsen": 20
+   "plaatsen": 19
   },
   {
    "t": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti",
@@ -223,7 +223,7 @@
    "tijd": "09:15–13:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Rob Timmermans",
-   "plaatsen": 20
+   "plaatsen": 18
   },
   {
    "t": "Actualiteiten",
@@ -231,7 +231,7 @@
    "tijd": "13:15–17:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Rob Timmermans",
-   "plaatsen": 20
+   "plaatsen": 18
   },
   {
    "t": "Alles wat je moet weten over de Wettelijke Verdeling",
@@ -242,12 +242,20 @@
    "plaatsen": 16
   },
   {
+   "t": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "d": "2027-02-15",
+   "tijd": "09:15–17:00",
+   "loc": "Hoevelaken",
+   "doc": "Rob Timmermans",
+   "plaatsen": 0
+  },
+  {
    "t": "Beleggen voor de Hypothecair Planner",
    "d": "2027-02-17",
    "tijd": "09:15–13:00",
    "loc": "Ridderkerk",
    "doc": "Monique Londema Trainer en Opleider",
-   "plaatsen": 22
+   "plaatsen": 21
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -263,7 +271,7 @@
    "tijd": "13:15–17:00",
    "loc": "Ridderkerk",
    "doc": "Rob Timmermans",
-   "plaatsen": 22
+   "plaatsen": 21
   },
   {
    "t": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti",
@@ -271,7 +279,7 @@
    "tijd": "13:15–17:00",
    "loc": "Ridderkerk",
    "doc": "Martine Glebbeek",
-   "plaatsen": 22
+   "plaatsen": 21
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -287,7 +295,7 @@
    "tijd": "09:15–13:00",
    "loc": "Zwolle",
    "doc": "Frank Paalman",
-   "plaatsen": 22
+   "plaatsen": 20
   },
   {
    "t": "Actualiteiten",
@@ -303,7 +311,15 @@
    "tijd": "13:15–17:00",
    "loc": "Zwolle",
    "doc": "Frank Paalman",
-   "plaatsen": 22
+   "plaatsen": 21
+  },
+  {
+   "t": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "d": "2027-02-22",
+   "tijd": "09:15–17:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Rob Timmermans",
+   "plaatsen": 21
   },
   {
    "t": "AI Onderhoud en Nazorg",
@@ -330,6 +346,14 @@
    "plaatsen": 16
   },
   {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-02-25",
+   "tijd": "09:15–13:00",
+   "loc": "Hoevelaken",
+   "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
    "t": "Estate Planning in Box 3",
    "d": "2027-02-25",
    "tijd": "13:15–17:00",
@@ -338,12 +362,20 @@
    "plaatsen": 16
   },
   {
+   "t": "Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies)",
+   "d": "2027-02-25",
+   "tijd": "13:15–17:00",
+   "loc": "Hoevelaken",
+   "doc": "Monique Londema Trainer en Opleider",
+   "plaatsen": 22
+  },
+  {
    "t": "AI Gespreksverslagen",
    "d": "2027-03-05",
    "tijd": "09:15–13:00",
    "loc": "Heerenveen",
    "doc": "Reinier Gunneman",
-   "plaatsen": 15
+   "plaatsen": 14
   },
   {
    "t": "Hypotheekmaster 2026",
@@ -359,6 +391,30 @@
    "tijd": "13:15–17:00",
    "loc": "Heerenveen",
    "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti",
+   "d": "2027-03-05",
+   "tijd": "13:15–17:00",
+   "loc": "Heerenveen",
+   "doc": "Martine Glebbeek",
+   "plaatsen": 22
+  },
+  {
+   "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
+   "d": "2027-03-08",
+   "tijd": "09:15–13:00",
+   "loc": "Oostzaan",
+   "doc": "Jasper Korrel",
+   "plaatsen": 22
+  },
+  {
+   "t": "Inventariseren fiscaal verleden 2026",
+   "d": "2027-03-08",
+   "tijd": "09:15–13:00",
+   "loc": "Oostzaan",
+   "doc": "Eric Bastiaan Pothoven",
    "plaatsen": 22
   },
   {
@@ -378,6 +434,14 @@
    "plaatsen": 16
   },
   {
+   "t": "Inventariseren fiscaal verleden 2026",
+   "d": "2027-03-16",
+   "tijd": "09:15–13:00",
+   "loc": "Hoevelaken",
+   "doc": "Eric Bastiaan Pothoven",
+   "plaatsen": 22
+  },
+  {
    "t": "Actualiteiten",
    "d": "2027-03-16",
    "tijd": "13:15–17:00",
@@ -394,11 +458,43 @@
    "plaatsen": 16
   },
   {
+   "t": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "d": "2027-03-18",
+   "tijd": "09:15–17:00",
+   "loc": "De Bonte Wever Assen",
+   "doc": "Rob Timmermans",
+   "plaatsen": 20
+  },
+  {
+   "t": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "d": "2027-03-22",
+   "tijd": "09:15–17:00",
+   "loc": "Hoevelaken",
+   "doc": "Rob Timmermans",
+   "plaatsen": 20
+  },
+  {
+   "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
+   "d": "2027-03-25",
+   "tijd": "09:15–13:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Jasper Korrel",
+   "plaatsen": 22
+  },
+  {
    "t": "Draagplichtovereenkomst",
    "d": "2027-03-25",
    "tijd": "13:15–17:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Eric Bastiaan Pothoven",
+   "plaatsen": 22
+  },
+  {
+   "t": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti",
+   "d": "2027-03-25",
+   "tijd": "13:15–17:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Martine Glebbeek",
    "plaatsen": 22
   },
   {
@@ -418,11 +514,59 @@
    "plaatsen": 16
   },
   {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-04-08",
+   "tijd": "13:15–17:00",
+   "loc": "Hengelo",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Inventariseren fiscaal verleden 2026",
+   "d": "2027-04-08",
+   "tijd": "13:15–17:00",
+   "loc": "Hengelo",
+   "doc": "Eric Bastiaan Pothoven",
+   "plaatsen": 22
+  },
+  {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-04-09",
+   "tijd": "09:15–13:00",
+   "loc": "Zwolle",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
    "t": "Actualiteiten",
    "d": "2027-04-09",
    "tijd": "13:15–17:00",
    "loc": "Zwolle",
    "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-04-09",
+   "tijd": "13:15–17:00",
+   "loc": "Zwolle",
+   "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
+   "t": "Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies)",
+   "d": "2027-04-15",
+   "tijd": "09:15–13:00",
+   "loc": "Ridderkerk",
+   "doc": "Monique Londema Trainer en Opleider",
+   "plaatsen": 22
+  },
+  {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-04-15",
+   "tijd": "09:15–13:00",
+   "loc": "Ridderkerk",
+   "doc": "Frank Paalman",
    "plaatsen": 22
   },
   {
@@ -434,6 +578,14 @@
    "plaatsen": 22
   },
   {
+   "t": "Inkomensbepaling zelfstandige ondernemers Zakelijk Inkomen",
+   "d": "2027-04-15",
+   "tijd": "13:15–17:00",
+   "loc": "Ridderkerk",
+   "doc": "Jasper Korrel",
+   "plaatsen": 22
+  },
+  {
    "t": "De Nieuwe pensioenwet",
    "d": "2027-04-20",
    "tijd": "09:15–13:00",
@@ -442,11 +594,43 @@
    "plaatsen": 22
   },
   {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-04-20",
+   "tijd": "09:15–13:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
    "t": "Actualiteiten",
    "d": "2027-04-20",
    "tijd": "13:15–17:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Rob Timmermans",
+   "plaatsen": 20
+  },
+  {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-04-20",
+   "tijd": "13:15–17:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-05-12",
+   "tijd": "09:15–13:00",
+   "loc": "Assen",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Inventariseren fiscaal verleden 2026",
+   "d": "2027-05-12",
+   "tijd": "09:15–13:00",
+   "loc": "Assen",
+   "doc": "Eric Bastiaan Pothoven",
    "plaatsen": 22
   },
   {
@@ -490,12 +674,20 @@
    "plaatsen": 16
   },
   {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-05-14",
+   "tijd": "13:15–17:00",
+   "loc": "Ridderkerk",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
    "t": "Draagplichtovereenkomst",
    "d": "2027-05-19",
    "tijd": "09:15–13:00",
    "loc": "Hoevelaken",
    "doc": "Eric Bastiaan Pothoven",
-   "plaatsen": 16
+   "plaatsen": 15
   },
   {
    "t": "De Nieuwe pensioenwet",
@@ -503,6 +695,14 @@
    "tijd": "09:15–13:00",
    "loc": "Eindhoven Van der Valk",
    "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
+   "t": "Kan de klant na overlijden in de woning blijven? Van testament naar hypotheekadvies (voorheen Testamentaire Clausules en hun impact op hypothecair advies)",
+   "d": "2027-05-21",
+   "tijd": "09:15–13:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Monique Londema Trainer en Opleider",
    "plaatsen": 22
   },
   {
@@ -514,10 +714,50 @@
    "plaatsen": 22
   },
   {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-05-21",
+   "tijd": "13:15–17:00",
+   "loc": "Eindhoven Van der Valk",
+   "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
+   "t": "Hypotheekmaster 2026",
+   "d": "2027-05-27",
+   "tijd": "09:15–13:00",
+   "loc": "Oostzaan",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Senioren en Overwaarde",
+   "d": "2027-05-27",
+   "tijd": "09:15–13:00",
+   "loc": "Oostzaan",
+   "doc": "Frank Paalman",
+   "plaatsen": 22
+  },
+  {
    "t": "Actualiteiten",
    "d": "2027-05-27",
    "tijd": "13:15–17:00",
    "loc": "Oostzaan",
+   "doc": "Rob Timmermans",
+   "plaatsen": 22
+  },
+  {
+   "t": "Samengestelde gezinnen en de juridisch-fiscale-financiële spaghetti",
+   "d": "2027-05-27",
+   "tijd": "13:15–17:00",
+   "loc": "Oostzaan",
+   "doc": "Martine Glebbeek",
+   "plaatsen": 22
+  },
+  {
+   "t": "Funderingsrisico’s bij aan- en verkoop van woningen",
+   "d": "2027-05-31",
+   "tijd": "09:15–17:00",
+   "loc": "Hoevelaken",
    "doc": "Rob Timmermans",
    "plaatsen": 22
   }
