@@ -1,9 +1,9 @@
-# Wekelijkse sitecheck – 2026-12-21
+# Wekelijkse sitecheck – 2026-12-28
 
-**Status:** ⚠️ aandachtspunten
+**Status:** ❌ actie nodig
 
 ## Kritiek
-- geen
+- 12 bestelknoppen naar verdwenen webshopproducten: https://www.dfobv.nl/product/aanmelden-gratis-introductiesessies-fastlane-advies-voor-de-financieel-adviseur/, https://www.dfobv.nl/product/aow-actualiteiten-oudedags-en-nabestaandenvoorzieningen/, https://www.dfobv.nl/product/gratis-event-met-6-partners-om-je-onderneming-te-versterken/, https://www.dfobv.nl/product/kennisbijeenkomst-fondsenplatform/, https://www.dfobv.nl/product/kennismakingsevent-erkend-mkb-adviseurs-en-expertisegroep-schade/, https://www.dfobv.nl/product/letselschade-workshop/
 
 ## Aandachtspunten
 - 194 pagina's met een titel langer dan 70 tekens (wordt in Google afgekapt), bijv. bgfo-hoofdstuk-10.html, bgfo-hoofdstuk-11.html, bgfo-hoofdstuk-12.html, bgfo-hoofdstuk-12a.html, bgfo-hoofdstuk-13.html
@@ -13,17 +13,18 @@
 - dubbele titel 'Congressen – Bureau DFO' op 2 pagina's: congressen.html, info-congressen.html
 - dubbele titel 'Contact – Bureau DFO' op 2 pagina's: contact.html, info-contact.html
 - dubbele titel 'Bureau DFO Nazorg- en onderhoudspakket DAK – Webshop Bureau ' op 2 pagina's: product-bureau-dfo-nazorg-en-onderhoudspakket-dak-2.html, product-bureau-dfo-nazorg-en-onderhoudspakket-dak.html
+- 12 links naar verdwenen webshopproducten (toevoegen aan _bron/dode_producten.json): https://www.dfobv.nl/product/aanmelden-gratis-introductiesessies-fastlane-advies-voor-de-financieel-adviseur/, https://www.dfobv.nl/product/aow-actualiteiten-oudedags-en-nabestaandenvoorzieningen/, https://www.dfobv.nl/product/gratis-event-met-6-partners-om-je-onderneming-te-versterken/, https://www.dfobv.nl/product/kennisbijeenkomst-fondsenplatform/, https://www.dfobv.nl/product/kennismakingsevent-erkend-mkb-adviseurs-en-expertisegroep-schade/, https://www.dfobv.nl/product/letselschade-workshop/, https://www.dfobv.nl/product/maak-eens-kennis-met-partners-voor-zakelijke-klanten-gratis-bijeenkomst/, https://www.dfobv.nl/product/rapport-onderzoek-financiele-software-2021/
 
 ## Overzicht
 - 561 pagina's in sitemap.xml; 561 indexeerbare pagina's
-- DFO Signalen: 93 pagina's, bijgewerkt 2026-12-21 (vorige week 92)
-- Serviceproviders (sp.dfobv.nl): 95 pagina's, bijgewerkt 2026-12-21 (vorige week 95)
-- Wft Permanent Actueel: 44 pagina's, bijgewerkt 2026-12-21 (vorige week 44)
-- AI Permanent Actueel: 12 pagina's, bijgewerkt 2026-12-21 (vorige week 12)
-- Nazorg & Onderhoud Portal: 2 pagina's, bijgewerkt 2026-12-21 (vorige week 2)
-- Vergaderruimte Amersfoort: 2 pagina's, bijgewerkt 2026-12-21 (vorige week 2)
-- Opleidingsportaal: 75 items
-- NVHP-planning: 28 items
+- DFO Signalen: 94 pagina's, bijgewerkt 2026-12-28 (vorige week 93)
+- Serviceproviders (sp.dfobv.nl): 96 pagina's, bijgewerkt 2026-12-28 (vorige week 95)
+- Wft Permanent Actueel: 45 pagina's, bijgewerkt 2026-12-28 (vorige week 44)
+- AI Permanent Actueel: 12 pagina's, bijgewerkt 2026-12-28 (vorige week 12)
+- Nazorg & Onderhoud Portal: 2 pagina's, bijgewerkt 2026-12-28 (vorige week 2)
+- Vergaderruimte Amersfoort: 2 pagina's, bijgewerkt 2026-12-28 (vorige week 2)
+- Opleidingsportaal: 73 items
+- NVHP-planning: 29 items
 - Nieuws: 400 items
-- zoeker: 5427 doorzoekbare items, waarvan 248 uit de portalen
-- 356 webshoplinks gecontroleerd, 0 niet meer bereikbaar
+- zoeker: 5428 doorzoekbare items, waarvan 251 uit de portalen
+- 356 webshoplinks gecontroleerd, 12 niet meer bereikbaar

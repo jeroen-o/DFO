@@ -106,7 +106,7 @@
     "DFO Compliance: Het hele AFM vergunningentraject doorgenomen in een dagdeel",
     "Eendaagse training",
     "Compliance",
-    "€ 282,50"
+    "€ 295,00"
    ],
    "summary": "Wil je een AFM-vergunning aanvragen? Tijdens deze praktijkgerichte DFO Compliance-training doorloop je in één dagdeel stap voor stap het volledige vergunningentraject. Je ontvangt alle benodigde documenten, formats en praktische uitleg om je aanvraag in één keer goed in te dienen."
   },
@@ -211,36 +211,6 @@
    "summary": "Volg de Masterclass AI Nazorg en Onderhoud Hypotheken en leer met ChatGPT en Copilot nazorg automatiseren, klantcommunicatie verbeteren en een eigen GPT of AI-agent bouwen voor jouw adviespraktijk."
   },
   {
-   "href": "/cursus/module-1-inleiding-zakelijk-financieren",
-   "cols": [
-    "Module 1 Inleiding Zakelijk Financieren",
-    "Eendaagse training",
-    "Bedrijfsvoering",
-    "€ 275,00"
-   ],
-   "summary": "Volg Module 1 Inleiding Zakelijk Financieren en leer balans-, rendement- en cashflowanalyses uitvoeren. Beoordeel de haalbaarheid van MKB-financieringen en stel een sterk financieringsvoorstel op."
-  },
-  {
-   "href": "/cursus/module-2-opstellen-van-een-zakelijk-financieringsvoorstel-met-toelichting",
-   "cols": [
-    "Module 2 Opstellen van een Zakelijk Financieringsvoorstel met toelichting",
-    "Eendaagse training",
-    "Bedrijfsvoering",
-    "€ 275,00"
-   ],
-   "summary": "Leer tijdens Module 2 hoe je een compleet zakelijk financieringsvoorstel opstelt. Werk met bedrijfs- en financiële analyses, investeringsplannen, zekerheden en een professionele onderbouwing voor banken en financiers."
-  },
-  {
-   "href": "/cursus/module-3-opstellen-van-een-prognose-en-liquiditeitsbegroting",
-   "cols": [
-    "Module 3 Opstellen van een prognose en liquiditeitsbegroting",
-    "Eendaagse training",
-    "Bedrijfsvoering",
-    "€ 275,00"
-   ],
-   "summary": "Volg Module 3 Prognose en Liquiditeitsbegroting en leer financiële prognoses en liquiditeitsbegrotingen opstellen voor financieringsaanvragen. Versterk je advies bij MKB-financieringen en bedrijfsovernames."
-  },
-  {
    "href": "/cursus/opleiding-particulier-schade",
    "cols": [
     "Opleiding particulier schade",
@@ -269,16 +239,6 @@
     "€ 310,00"
    ],
    "summary": "Volg de Schade Boost Dag en fris je kennis van schadebehandeling op. Bespreek actuele jurisprudentie, KiFiD-uitspraken, polisvoorwaarden, verkeersrecht en praktijkcasussen voor een sterkere schadepraktijk."
-  },
-  {
-   "href": "/cursus/training-digitale-weerbaarheid",
-   "cols": [
-    "training Digitale Weerbaarheid",
-    "Eendaagse training",
-    "Compliance",
-    "€ 200,00"
-   ],
-   "summary": ""
   },
   {
    "href": "/cursus/training-orv",
@@ -749,33 +709,29 @@
     "€ 350,00"
    ],
    "summary": ""
+  },
+  {
+   "href": "/cursus/zakelijk-financieren-inzicht-en-toepassing",
+   "cols": [
+    "Zakelijk Financieren Inzicht en Toepassing",
+    "Eendaagse training",
+    "Hypotheken",
+    "€ 350,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": "/cursus/zakelijk-financieren-voor-het-financieel-advieskantoor",
+   "cols": [
+    "Zakelijk financieren voor het financieel advieskantoor",
+    "Meerdaagse training",
+    "Bedrijfsvoering",
+    "€ 1075,00"
+   ],
+   "summary": "Volg de opleiding Zakelijk Financieren voor het Financieel Advieskantoor en leer ondernemers begeleiden bij financieringsaanvragen. Krijg inzicht in jaarrekeningen, leencapaciteit, financieringsvormen en kredietbeoordeling."
   }
  ],
  "evenementen": [
-  {
-   "href": null,
-   "cols": [
-    "DFO Avondcollege: Training Acception",
-    "29-12-2026",
-    "Hoevelaken",
-    "Jeroen Oversteegen",
-    "10",
-    "€ 122,50"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
-    "DFO Avondcollege: Training Acception",
-    "12-01-2027",
-    "Hoevelaken",
-    "Jeroen Oversteegen",
-    "10",
-    "€ 122,50"
-   ],
-   "summary": ""
-  },
   {
    "href": null,
    "cols": [
@@ -783,7 +739,7 @@
     "21-01-2027",
     "Hoevelaken",
     "Eric Pothoven",
-    "5",
+    "3",
     "€ 350,00"
    ],
    "summary": ""
@@ -795,7 +751,7 @@
     "25-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "3",
+    "1",
     "€ 225,00"
    ],
    "summary": ""
@@ -815,18 +771,6 @@
   {
    "href": null,
    "cols": [
-    "Workshop Risicogericht adviseren van MKB bedrijven",
-    "28-01-2027",
-    "Hoevelaken",
-    "Joost Schipaanboord",
-    "10",
-    "€ 310,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Workshop Verkeersrecht (basis)",
     "28-01-2027",
     "Hoevelaken",
@@ -839,24 +783,24 @@
   {
    "href": null,
    "cols": [
-    "DFO Avondcollege: Training Acception",
-    "28-01-2027",
-    "Hoevelaken",
-    "Jeroen Oversteegen",
-    "9",
-    "€ 122,50"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Opleiding Wwft & Sanctiewet",
     "28-01-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
     "1",
     "€ 235,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "DFO Avondcollege: Training Acception",
+    "28-01-2027",
+    "Hoevelaken",
+    "Jeroen Oversteegen",
+    "8",
+    "€ 122,50"
    ],
    "summary": ""
   },
@@ -951,7 +895,7 @@
     "11-02-2027",
     "Hoevelaken",
     "Robert-Jan van Loon",
-    "9",
+    "7",
     "€ 225,00"
    ],
    "summary": ""
@@ -1019,6 +963,18 @@
   {
    "href": null,
    "cols": [
+    "Workshop Risicogericht adviseren van MKB bedrijven",
+    "11-03-2027",
+    "Hoevelaken",
+    "Joost Schipaanboord",
+    "10",
+    "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
     "4-daagse opleiding Schade Zakelijk",
     "11-03-2027",
     "Hoevelaken",
@@ -1035,8 +991,20 @@
     "18-03-2027",
     "Hoevelaken",
     "Anita Hol-Bubeck",
-    "7",
+    "6",
     "€ 245,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Het hele AFM vergunningentraject doorgenomen in een dagdeel",
+    "18-03-2027",
+    "Hoevelaken",
+    "Robert-Jan van Loon",
+    "10",
+    "€ 295,00"
    ],
    "summary": ""
   },
@@ -1079,18 +1047,6 @@
   {
    "href": null,
    "cols": [
-    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
-    "25-03-2027",
-    "Eindhoven",
-    "Eric Pothoven",
-    "10",
-    "€ 350,00"
-   ],
-   "summary": ""
-  },
-  {
-   "href": null,
-   "cols": [
     "Opleiding Wwft & Sanctiewet",
     "25-03-2027",
     "Eindhoven Van der Valk",
@@ -1103,11 +1059,23 @@
   {
    "href": null,
    "cols": [
+    "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort",
+    "25-03-2027",
+    "Eindhoven",
+    "Eric Pothoven",
+    "6",
+    "€ 350,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
     "Tweedaagse training: Vergroot je advieskracht voor “senioren” met overwaarde",
     "14-04-2027",
     "Hoevelaken",
     "René Kuiper",
-    "13",
+    "10",
     "€ 630,00"
    ],
    "summary": ""
@@ -1133,6 +1101,30 @@
     "Anita Hol-Bubeck",
     "7",
     "€ 310,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Het hele AFM vergunningentraject doorgenomen in een dagdeel",
+    "20-05-2027",
+    "Hoevelaken",
+    "Robert-Jan van Loon",
+    "10",
+    "€ 295,00"
+   ],
+   "summary": ""
+  },
+  {
+   "href": null,
+   "cols": [
+    "Het hele AFM vergunningentraject doorgenomen in een dagdeel",
+    "30-09-2027",
+    "Hoevelaken",
+    "Robert-Jan van Loon",
+    "10",
+    "€ 295,00"
    ],
    "summary": ""
   }
