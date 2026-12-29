@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T14:29:30.216Z",
+ "bijgewerkt": "2026-12-29T13:40:57.422Z",
  "items": [
   {
    "t": "DFO Signalen week 52 – 2026",
@@ -3557,6 +3557,15 @@
    "opgehaald": "2026-11-07"
   },
   {
+   "d": "2026-08-19",
+   "t": "Marktadvies Verbond van Verzekeraars voor deelname aan SIVI",
+   "u": "https://www.sivi.org/actueel/marktadvies-verbond-van-verzekeraars-voor-deelname-aan-sivi/",
+   "x": "Het Verbond van Verzekeraars heeft zijn leden die nog geen deelnemer zijn van SIVI, geadviseerd om dat alsnog te worden. Door deel te nemen dragen zij bij aan de ontwikkeling en het beheer van sectorbrede standaarden voor digitale samenwerking.",
+   "bron": "SIVI",
+   "home": "https://www.sivi.org/",
+   "opgehaald": "2026-12-29"
+  },
+  {
    "d": "2026-08-18",
    "t": "Kifid verwelkomt twee nieuwe leden",
    "u": "https://www.kifid.nl/nieuws/kifid-verwelkomt-twee-nieuwe-leden/",
@@ -3590,15 +3599,6 @@
    "x": "EIOPA's Board of Supervisors has elected Stavros Konstantas, Director of Occupational and Private Insurance Supervision at the Bank of Greece, to EIOPA’s Management Board.",
    "bron": "EIOPA",
    "home": "https://www.eiopa.europa.eu/",
-   "opgehaald": "2026-11-07"
-  },
-  {
-   "t": "Aantallen en kenmerken Van Verenigingen van Eigenaren 2025",
-   "u": "https://www.cbs.nl/nl-nl/maatwerk/2026/33/aantallen-en-kenmerken-van-verenigingen-van-eigenaren-2025",
-   "d": "2026-08-12",
-   "x": "De tabellenset geeft inzicht in aantallen en kenmerken van Verenigingen van Eigenaren (VvE’s), woningen in VvE’s en de huishoudens die in deze woningen wonen op 1 januari 2025.",
-   "bron": "CBS",
-   "home": "https://www.cbs.nl/",
    "opgehaald": "2026-11-07"
   }
  ]
